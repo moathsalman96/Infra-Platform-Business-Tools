@@ -169,7 +169,7 @@ All AWS access from GitHub Actions uses **OIDC** — no long-lived access keys.
 
 - IAM role: `GitHubActionsTerraformIAMrole` (has `AdministratorAccess`)
 - Trust policy allows `sts:AssumeRoleWithWebIdentity` from this repo only
-- Subject filter: `repo:moathsalman4/Infra-Platform-Business-Tools:ref:refs/heads/*` and `repo:.../...:pull_request`
+- Subject filter: `repo:moathsalman96/Infra-Platform-Business-Tools:ref:refs/heads/*` and `repo:.../...:pull_request`
 - IAM OIDC provider: `arn:aws:iam::123456789012:oidc-provider/token.actions.githubusercontent.com`
 
 ### How it works at runtime
@@ -261,4 +261,4 @@ Examples:
 
 ## Contact / Owner
 
-Repo owner: `@moathsalman4`
+Repo owner: `@moathsalman96`

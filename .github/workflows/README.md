@@ -28,7 +28,7 @@ permissions:
     role-session-name: gha-...-${{ github.run_id }}
 ```
 
-The trust policy on `GitHubActionsTerraformIAMrole` only allows assumption from this specific repo (`moathsalman4/Infra-Platform-Business-Tools`), so a fork can't authenticate.
+The trust policy on `GitHubActionsTerraformIAMrole` only allows assumption from this specific repo (`moathsalman96/Infra-Platform-Business-Tools`), so a fork can't authenticate.
 
 ## Apply Workflow Pattern (vpc-dev.yml, eks-dev.yml)
 
