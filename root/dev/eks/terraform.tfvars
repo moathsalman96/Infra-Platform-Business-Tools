@@ -2,9 +2,9 @@ cluster_name    = "main-cluster"
 cluster_version = "1.34"
 workers_name    = "worker-node"
 aws_region      = "us-east-1"
-admin_role_arns = { sso_admin = "arn:aws:iam::665832051028:role/aws-reserved/sso.amazonaws.com/AWSReservedSSO_AdministratorAccess_e23b6bc89fc39a38",
-  cicd      = "arn:aws:iam::665832051028:role/GitHubActionsAppCICDRole",
-  terraform = "arn:aws:iam::665832051028:role/GitHubActionsTerraformIAMrole"
+admin_role_arns = { sso_admin = "arn:aws:iam::123456789012:role/aws-reserved/sso.amazonaws.com/AWSReservedSSO_AdministratorAccess_e23b6bc89fc39a38",
+  cicd      = "arn:aws:iam::123456789012:role/GitHubActionsAppCICDRole",
+  terraform = "arn:aws:iam::123456789012:role/GitHubActionsTerraformIAMrole"
 }
 instance_types                           = ["t3.medium", "t3a.medium", "t3.large", "t3a.large"]
 min_size                                 = 1

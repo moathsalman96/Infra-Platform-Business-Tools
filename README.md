@@ -16,8 +16,8 @@ AWS infrastructure-as-code for a multi-environment platform built on **EKS (Kube
 │   ├── dev/
 │   │   ├── vpc/             # ✅ Active — wires VPC module for dev
 │   │   └── eks/             # ✅ Active — wires EKS module for dev
-│   ├── staging/             # 📋 Skeleton (empty) — for future use
-│   └── prod/                # 📋 Skeleton (empty) — for future use
+│   ├── staging/             # Terraform for VPC and EKS, same modules as dev
+│   └── prod/                # 📋 Skeleton — for future use
 │
 ├── .github/workflows/       # CI/CD pipelines
 │   ├── vpc-dev.yml          # Plan on PR, apply on merge — VPC dev
@@ -170,7 +170,7 @@ All AWS access from GitHub Actions uses **OIDC** — no long-lived access keys.
 - IAM role: `GitHubActionsTerraformIAMrole` (has `AdministratorAccess`)
 - Trust policy allows `sts:AssumeRoleWithWebIdentity` from this repo only
 - Subject filter: `repo:moathsalman4/Infra-Platform-Business-Tools:ref:refs/heads/*` and `repo:.../...:pull_request`
-- IAM OIDC provider: `arn:aws:iam::665832051028:oidc-provider/token.actions.githubusercontent.com`
+- IAM OIDC provider: `arn:aws:iam::123456789012:oidc-provider/token.actions.githubusercontent.com`
 
 ### How it works at runtime
 

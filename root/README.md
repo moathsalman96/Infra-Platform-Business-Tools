@@ -10,7 +10,7 @@ root/
 │   ├── vpc/            VPC for dev
 │   └── eks/            EKS cluster for dev
 │
-├── staging/            📋 Skeleton (empty files) — placeholder for future env
+├── staging/            Terraform for VPC and EKS, same modules as dev
 │   ├── vpc/
 │   └── eks/
 │

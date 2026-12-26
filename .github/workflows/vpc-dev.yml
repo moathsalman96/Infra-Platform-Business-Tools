@@ -48,7 +48,7 @@ jobs:
       - name: Configure AWS credentials via OIDC
         uses: aws-actions/configure-aws-credentials@v4
         with:
-          role-to-assume: arn:aws:iam::665832051028:role/GitHubActionsTerraformIAMrole
+          role-to-assume: arn:aws:iam::${{ secrets.AWS_ACCOUNT_ID }}:role/GitHubActionsTerraformIAMrole
           aws-region: us-east-1
           role-session-name: gha-vpc-dev-${{ github.run_id }}
 

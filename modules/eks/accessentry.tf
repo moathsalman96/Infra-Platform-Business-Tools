@@ -79,7 +79,7 @@ resource "aws_eks_access_policy_association" "terraform" {
 # Personal admin access for the developer's IAM user
 resource "aws_eks_access_entry" "iam_admin" {
   cluster_name  = aws_eks_cluster.main_cluster.name
-  principal_arn = "arn:aws:iam::665832051028:user/salman_practice"
+  principal_arn = "arn:aws:iam::123456789012:user/salman_practice"
   type          = "STANDARD"
 }
 

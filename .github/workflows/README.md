@@ -23,7 +23,7 @@ permissions:
 
 - uses: aws-actions/configure-aws-credentials@v4
   with:
-    role-to-assume: arn:aws:iam::665832051028:role/GitHubActionsTerraformIAMrole
+    role-to-assume: arn:aws:iam::123456789012:role/GitHubActionsTerraformIAMrole
     aws-region: us-east-1
     role-session-name: gha-...-${{ github.run_id }}
 ```
